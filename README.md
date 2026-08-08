@@ -10,3 +10,5 @@ Window Functions: OVER, PARTITION BY, and Row Ranking functions for advanced ana
 This project strengthened my practical understanding of relational database concepts and advanced SQL query optimization, enabling me to derive meaningful insights from structured data such as top-selling tracks, customer purchase patterns, and revenue trends.
 
 Skills demonstrated: SQL | Data Analysis | Database Management | Query Optimization | Window Functions | Joins
+
+<img width="710" height="574" alt="MusicDatabaseSchema" src="https://github.com/user-attachments/assets/078050d5-82c2-4ad9-b504-642551457e3c" />
